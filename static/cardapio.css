@@ -1,0 +1,60 @@
+body{
+    background-color: #bbdefb;
+    font-family: 'Patrick Hand', cursive;
+}
+
+.topo {
+    font-family: 'Bangers', cursive;
+    text-align: center;
+    padding: 20px;
+    color: #37474f;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.topo h1, .topo h2 {
+    margin: 0;
+}
+
+.lista {
+    background-color: #fff9c4;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    color: #424242;
+}
+
+.c {
+    display: inline-block;
+    background-color: #42a5f5;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 44%;
+
+}
+
+.c:hover {
+    background-color: #1e88e5;
+}
+
+.voltar {
+    margin: 5px;
+}
+
+.botao-voltar {
+    background-color: #ef5350;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.botao-voltar:hover {
+    background-color: #e53935;
+}

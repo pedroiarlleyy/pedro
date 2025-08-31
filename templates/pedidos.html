@@ -3,10 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <title>PEDIDOS</title>
-    <link rel="stylesheet" href="../static/hamburgueria.css">
+    <link rel="stylesheet" href="../static/pedidos.css">
 </head>
 <body>
-    <div class="voltar"><a href="/cardapio" class="botao-voltar">⬅ Voltar</a></div>
+    <div class="voltar">
+        <a href="/cardapio" class="botao-voltar">⬅ Voltar</a>
+    </div>
+    <div class="clientes">
+        <br>
+
+        <a href="/clientes" class="botao-clientes"> Ver Pedidos Realizados </a>
+    </div>
 
     <div class="topo">
         <h1>PEDIDOS</h1>
@@ -22,6 +29,7 @@
         <option value="Hambúrguer de Siri">Hambúrguer de Siri - R$ 22</option>
         <option value="Duplo de Siri">Duplo de Siri - R$ 28</option>
         <option value="Bob Burguer">Bob Burguer - R$ 24</option>
+        <option value="Sarah Burguer">Sarah Burguer - R$ 15</option>
     </select><br><br>
 
     <label>Quantidade:</label><br>
@@ -29,13 +37,6 @@
 
     <button type="submit">COMPRAR</button>
 </form>
-        {% if enviado %}
-    <h2>✅ PEDIDO FEITO!</h2>
-    <p>Obrigado, {{ nome }}! Você pediu {{ qtd }}x {{ item }}.</p>
-{% else %}
-    <!-- formulário aqui -->
-{% endif %}
-
     </div>
 
 </body>

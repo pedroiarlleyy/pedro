@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes que Pediram</title>
+    <link rel="stylesheet" href="../static/clientes.css">
+</head>
+<body>
+<div class="topo">
+    <h1>Lista de Pedidos Realizados</h1>
+</div>
+    {% if pedidos %}
+        <ul>
+            {% for pedido in pedidos %}
+                <li>
+                    <strong>{{ pedido.nome }}</strong> pediu
+                    {{ pedido.qtd }}x {{ pedido.item }} –
+                   Total: R$ {{ "%.2f"|format(pedido.valor_total) }}
+                </li>
+            {% endfor %}
+        </ul>
+
+    {% else %}
+
+<div class="lista">  <p>Nenhum pedido foi feito ainda.</p> </div>
+    {% endif %}
+
+    <br>
+<div class="pedidos">
+    <a href="/pedidos" class="botao-pedidos"> Voltar para a Página de pedidos </a>
+    </div>
+</body>
+</html>
